@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Project Title: "Taskora"
 
 Description:
@@ -17,3 +18,7 @@ JavaScript (ES6+)
 Tailwind CSS
 UUID for unique IDs
 Local Storage API
+=======
+# Taskora
+A React-based Todo application that allows users to add, edit, delete, and manage tasks with data persistence using local storage.
+>>>>>>> c30fa8c62f5844f7d703bc2715f316059967e4fe
